@@ -1,5 +1,23 @@
 # Couch.AI
+*A command-line prototype for transcribing and summarising videos, built before Couch.Tools.*
 
-A Python command-line prototype I wrote before Couch.Tools. It takes a YouTube link or a local video, transcribes it with Whisper, summarises it, and saves a Markdown note with tags. It was my first attempt at the same idea.
+## Context
+Built in 2023 as my own Python attempt at the idea before I paid someone to build Couch.Tools properly. It is a simple script rather than a web app, and covers the core transcription and summarisation loop.
 
-**Status:** Archived prototype.
+## What it does
+- Accepts a YouTube link or a local video file
+- Downloads the video and extracts the audio
+- Transcribes the audio using Whisper via the OpenAI API
+- Summarises the transcript
+- Saves a Markdown note with the date and hashtags to a notes folder
+
+## Built with
+Python, openai, pytube, moviepy, validators.
+
+## Running it
+1. Install the required packages: `pip install openai pytube moviepy validators`
+2. Configure the required environment variables
+3. Run the script: `python couch.py`
+
+## Status
+Archived prototype.
