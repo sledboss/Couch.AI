@@ -2,7 +2,7 @@
 *A command-line prototype for transcribing and summarising videos, built before Couch.Tools.*
 
 ## Context
-Built in 2023 as my own Python attempt at the idea before I paid someone to build Couch.Tools properly. It is a simple script rather than a web app, and covers the core transcription and summarisation loop.
+Built in class in 2023 as my own Python attempt at the idea, and it is what led me to pay someone to build Couch.Tools properly. It is a simple script rather than a web app, and covers the core transcription and summarisation loop.
 
 ## What it does
 - Accepts a YouTube link or a local video file
